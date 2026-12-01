@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms of Service - Minla Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F7F4EC;
+    --navy: #16223B;
+    --rust: #B5502E;
+    --gray: #7A7A72;
+    --line: rgba(22,34,59,0.1);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    background: var(--cream);
+    background-image: radial-gradient(rgba(22,34,59,0.09) 1px, transparent 1px);
+    background-size: 26px 26px;
+    color: var(--navy);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+  }
+
+  .page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5vh 8vw;
+  }
+
+  /* HEADER */
+  .header {
+    width: 100%;
+    max-width: 720px;
+    margin-bottom: 4rem;
+  }
+
+  .logo-link {
+    display: inline-block;
+  }
+
+  .logo-link img {
+    width: min(180px, 36vw);
+    height: auto;
+    display: block;
+    image-rendering: -webkit-optimize-contrast;
+  }
+
+  /* CONTENT */
+  .tos-content {
+    width: 100%;
+    max-width: 720px;
+    flex: 1 0 auto;
+  }
+
+  .eyebrow {
+    font-size: 10.5px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--rust);
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+  }
+
+  .tos-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: 1.8rem;
+    color: var(--navy);
+    margin-bottom: 2rem;
+    line-height: 1.25;
+  }
+
+  .tos-body {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--navy);
+  }
+
+  .tos-body p { margin-bottom: 1rem; }
+  .tos-body p:last-child { margin-bottom: 0; }
+
+  .tos-body h4 {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gray);
+    margin: 1.4rem 0 0.5rem;
+  }
+
+  .tos-body h4:first-child { margin-top: 0; }
+
+  .tos-body a {
+    color: var(--rust);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(181,80,46,0.35);
+  }
+
+  /* FOOTER */
+  .footer-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    width: 100%;
+    padding-top: 4vh;
+  }
+
+  .footer-links {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+  }
+
+  .footer-links a {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(22,34,59,0.6);
+    text-decoration: none;
+    padding: 0.6rem 0.8rem;
+    transition: color 0.2s ease;
+  }
+
+  .footer-links a:hover { color: var(--rust); }
+
+  .footer {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(122,122,114,0.6);
+    white-space: nowrap;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 480px) {
+    .page { padding: 4vh 6vw; }
+    .header { margin-bottom: 2.5rem; }
+    .tos-title { font-size: 1.5rem; }
+    .footer-wrap { gap: 0.5rem; padding-top: 3vh; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="header">
+    <a href="/" class="logo-link">
+      <img src="/logo.png" alt="Minla Labs" width="1975" height="576">
+    </a>
+  </div>
+
+  <div class="tos-content">
+    <p class="eyebrow">Legal</p>
+    <h1 class="tos-title">Terms of Service</h1>
+    <div class="tos-body">
+      <p>These Terms of Service (these &ldquo;TOS&rdquo;) are entered into by and between Minla Labs, Inc. (&ldquo;Minla Labs&rdquo;), a Delaware company, and you, the customer that has signed up for [...]
+      <p>By clicking the &ldquo;Accept&rdquo; button at the bottom of this website, Customer expressly: (A) acknowledges that Customer has read the Service Supplement and these TOS in their entirety, [...]
+      <p>For valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties hereby agree as follows:</p>
+            <h4>1. Definitions</h4>
+      <p>Capitalized terms have the meanings set forth below or as defined within this TOS.</p>
+      <p><strong>&ldquo;AI Functionalities&rdquo;</strong> means any and all functions of the Services generated, created or provided, in whole or in part, using machine learning models.</p>
+      <p><strong>&ldquo;Authorized User&rdquo;</strong> means an individual who is an employee or agent of the Customer and is using the Services pursuant to these TOS.</p>
+      <p><strong>&ldquo;Customer Data&rdquo;</strong> means all information used, processed, or stored by Customer or on Customer&rsquo;s behalf, or provided to Minla Labs for such processing or stora[...]
+      <p><strong>&ldquo;Confidential Information&rdquo;</strong> means all information disclosed by a Party (&ldquo;Disclosing Party&rdquo;) to the other Party (&ldquo;Receiving Party&rdquo;), whether[...]
+      <p><strong>&ldquo;Process&rdquo;</strong> and its correlatives means the retrieval of Customer-specified data from a Customer-designated data source that is transmitted to another Customer-desig[...]
+      <p><strong>&ldquo;Services&rdquo;</strong> means Minla Labs&rsquo;s software-as-a-service platform and any included services or documentation.</p>
+      <p><strong>&ldquo;Service Supplement&rdquo;</strong> means a Service Supplement for Services entered into under the MSA by Minla Labs and Customer, which includes Minla Labs&rsquo;s Privacy Stat[...]
+      <p><strong>&ldquo;Updates&rdquo;</strong> mean updates to the Services, which may include modifications, bug fixes, patches and other error corrections. All Updates shall constitute part of the [...]
+      <p><strong>&ldquo;Upgrades&rdquo;</strong> mean modifications or enhancements to the Services that enable Customer to access additional features and/or functionality of the Services and may be s[...]
+            <h4>2. Services</h4>
+      <p><strong>(a) License Grant.</strong> Minla Labs hereby grants the Customer a limited, non-exclusive revocable, and non-transferable license, without right of sublicense, during the Term to acc[...]
+      <p><strong>(b) Restrictions on Use.</strong> Customer shall not edit, alter, abridge or otherwise change in any manner the content of the Services, including, without limitation, all copyright a[...]
+      <p><strong>(c) Reservation of Rights.</strong> Minla Labs reserves all rights not expressly granted to Customer in this Agreement. Except for the limited rights and licenses expressly granted un[...]
+      <p><strong>(d) Updates.</strong> Minla Labs may, from time to time in its sole discretion, develop and provide Updates which may modify features, workflows, or functionality (including AI Functi[...]
+      <p><strong>(e) License Compliance.</strong> At any time during the Term, Minla Labs may audit Customer&rsquo;s license compliance hereunder. Customer agrees to cooperate during such license comp[...]
+      <p><strong>(f) Suspension of the Services.</strong> Without limiting any of Minla Labs&rsquo;s other rights or remedies whether at law, in equity, or under this Agreement, Minla Labs may suspend[...]
+            <h4>3. Customer Obligations</h4>
+      <p><strong>(a) Use of Service.</strong> To use the Services, Minla Labs will provide Customer with administrative access to the Services that will enable Customer and Authorized Users to access [...]
+      <p><strong>(b) Retrieval of Customer Data.</strong> Customer is solely responsible for obtaining all rights, licenses, permissions, consents and other authorizations necessary to access and use [...]
+      <p><strong>(c) Compliance with Agreement and Laws.</strong> Customer agrees, represents, and warrants that any use of the Services by Customer and its Authorized Users will be lawful and only in[...]
+      <p><strong>(d) Third Party Misappropriation.</strong> Customer shall safeguard the Services from infringement, misappropriation, theft, misuse, or unauthorized access. Customer will promptly not[...]
+            <h4>4. Fees and Payment</h4>
+      <p>Customer shall pay Minla Labs such fees as described in the Service Supplement (the &ldquo;Fees&rdquo;), on the payment terms set forth in the Service Supplement, together with taxes as set f[...]
+            <h4>5. Support and Other Services</h4>
+      <p><strong>(a) SLA.</strong> Minla Labs will use commercially reasonable efforts to provide the Services with a non-binding service availability target of ninety-nine-point five percent (99.5%) [...]
+      <p><strong>(b) Support.</strong> Minla Labs shall provide Support Services as set forth in this Section 5(b). Support Services apply to the support provided by Minla Labs as part of the Services[...]
+      <p>Minla Labs Support is included as a part of the Services. The Support consists of: Email Support (Minla Labs will respond to email messages sent by personnel of Customer during normal busines[...]
+      <p>Customer&rsquo;s obligations with respect to Support are: (1) Trained Contacts &mdash; Customer will appoint at least one individual, but preferably two individuals, within its organization t[...]
+            <h4>6. Intellectual Property</h4>
+      <p><strong>(a) The Services.</strong> Customer agrees that as between Minla Labs and the Customer, Minla Labs owns all right, title, and interest, including all intellectual property rights, in [...]
+      <p><strong>(b) Customer Data.</strong> As between the Parties, Customer is and will remain the sole and exclusive owner of all right, title, and interest in and to all Customer Data, subject to [...]
+            <h4>7. Data Security and Privacy</h4>
+      <p><strong>(a) Privacy.</strong> Customer and Minla Labs may be subject to those certain privacy laws, including the European Privacy and Electronic Communications Directive (Directive 2002/58/E[...]
+      <p>(i) Both Parties will comply with all applicable requirements of the Data Protection Legislation.</p>
+      <p>(ii) Customer is solely responsible for obtaining, maintaining, and conveying Customer Data subject to all required consents under the Data Protection Legislation, including but not limited t[...]
+      <p>(iii) With respect to any Customer Data processed by Minla Labs in connection with the performance of its obligations under the Service Supplement, Minla Labs shall: (A) Process the Customer [...]
+      <p><strong>(b) Security.</strong> In connection with Minla Labs&rsquo;s performance of the Services, Minla Labs shall use reasonable and appropriate security measures to protect the Customer Dat[...]
+            <h4>8. Disclaimer</h4>
+      <p>EXCEPT AS EXPLICITLY INCLUDED IN THE SERVICE SUPPLEMENT, THE MSA OR THESE TOS, CUSTOMER ACKNOWLEDGES AND AGREES THAT THE SERVICES, THE CONTENTS THEREIN, AND ANY ACCOMPANYING DOCUMENTATION ARE[...]
+      <p>MINLA LABS DOES NOT WARRANT THAT THE SERVICES WILL: PERFORM ERROR-FREE OR WITHOUT INTERRUPTION; MEET ANY PERFORMANCE OR RELIABILITY STANDARDS; BE FREE FROM BUGS, VIRUSES, HARMFUL CODE, ERRORS[...]
+      <p>USE OF ANY REPORTS, OUTPUTS, RESULTS, RESPONSES, INSIGHTS OR OTHER MATERIAL DOWNLOADED OR OBTAINED THROUGH THE USE OF THE SERVICES SHALL BE AT CUSTOMER&rsquo;S OWN DISCRETION AND RISK AND CUS[...]
+            <h4>9. Infringement Indemnification and Mitigation</h4>
+      <p><strong>(a) Minla Labs Infringement Indemnity.</strong> Minla Labs, at its expense, will defend, indemnify, and hold harmless Customer and its directors, officers, employees and other agents [...]
+      <p><strong>(b) Infringement Mitigation.</strong> If an IP Claim is brought or threatened against Customer and/or Minla Labs, Minla Labs, at its sole option and expense, may: (i) procure for Cust[...]
+      <p><strong>(c) Exclusions.</strong> Customer acknowledges and agrees that Minla Labs will have no obligation or liability hereunder with respect to any infringement to the extent that it arises [...]
+            <h4>10. Customer&rsquo;s Indemnification Obligations</h4>
+      <p>Customer will indemnify, defend, and hold harmless Minla Labs and its subsidiaries, affiliates, shareholders, directors, officers, employees and licensors (the &ldquo;Minla Labs Parties&rdquo[...]
+            <h4>11. Limitation of Liability</h4>
+      <p>THE MINLA LABS PARTIES WILL NOT BE LIABLE (JOINTLY OR SEVERALLY) TO CUSTOMER, AUTHORIZED USERS, OR ANY THIRD PARTY, FOR INDIRECT, CONSEQUENTIAL, SPECIAL, INCIDENTAL, PUNITIVE, OR EXEMPLARY DA[...]
+            <h4>12. Term; Early Termination</h4>
+      <p><strong>(a) Term.</strong> The initial term of these TOS will commence on the Effective Date and will remain in force for the length of time specified in the Service Supplement or MSA, as app[...]
+      <p><strong>(b) Termination.</strong> These TOS and the Customer&rsquo;s right to use the Services shall terminate upon the termination of the Service Supplement as set forth therein.</p>
+      <p><strong>(c) Effects of Termination.</strong> (i) Any termination under this Section 12 (Term; Early Termination) will become effective on the date set forth in the applicable termination prov[...]
+      <p>(ii) Subject to Customer&rsquo;s payment in full of all unpaid Fees, and upon Customer&rsquo;s request within thirty (30) days of termination of the Service Supplement, Minla Labs shall provi[...]
+            <h4>13. Confidentiality</h4>
+      <p>Customer and Minla Labs shall hold Confidential Information in confidence, and the Receiving Party shall not disclose Confidential Information to any third party or use it for any purpose oth[...]
+            <h4>14. Injunctive Relief</h4>
+      <p>If Customer breaches Section 2 (Services) of these TOS, or if either Party breaches Section 13 (Confidentiality) of these TOS, the other Party will be entitled, in addition to any other right[...]
+            <h4>15. Miscellaneous</h4>
+      <p><strong>(a) Notice.</strong> Any notice hereunder shall be deemed to have been given and received when personally delivered in writing, on the day of actual delivery if sent via electronic ma[...]
+      <p><strong>(b) Amendment.</strong> These TOS may not be amended except in a writing executed by authorized representatives of Customer and Minla Labs.</p>
+      <p><strong>(c) Assignment.</strong> The Service Supplement is not transferable, assignable, delegable, or sublicenseable by Customer in whole or in part, without the prior written permission of [...]
+      <p><strong>(d) Survival.</strong> The following obligations of the Parties will survive termination or expiration of this TOS for any reason: Sections 2(b), 2(c), 3, 4, 6, 7, 8, 9, 10, 11, 12, 1[...]
+      <p><strong>(e) Independent Contractor.</strong> Minla Labs and Customer are independent parties and are correctly categorized as contractors of one another. Nothing in this Agreement or otherwis[...]
+      <p><strong>(f) Binding Effect and Third-Party Beneficiary.</strong> Except if specifically stated in the Service Supplement, neither Party, nor any of their respective employees or agents, will [...]
+      <p><strong>(g) Waiver of Rights.</strong> Except where specifically stated to the contrary, all remedies available to either Party for breach of the MSA, the Service Supplement or these TOS, at [...]
+      <p><strong>(h) Severability.</strong> If any provision or portion thereof of the MSA, the Service Supplement, these TOS or their application in a particular circumstance is held to be invalid or[...]
+      <p><strong>(i) Export Control Laws.</strong> The Services are subject to export controls under the laws and regulations of the United States (&ldquo;U.S.&rdquo;) and any other applicable countri[...]
+      <p><strong>(j) Choice of Law and Venue.</strong> The Service Supplement and these TOS shall in all respects be governed by and interpreted, construed and enforced in accordance with the laws of [...]
+      <p><strong>(k) Force Majeure.</strong> Any failure or delay by Minla Labs in the performance of its obligations pursuant to these TOS will not be deemed a default or breach of these TOS or a gro[...]
+      <p><strong>(l) Entire Agreement.</strong> These TOS along with the MSA, the Service Supplement and other materials on the Service Supplement contains the final and entire agreement of the Partie[...]
+      <p><strong>(m) Conflict of Terms.</strong> In the case of any inconsistency between the provisions of these TOS and any provision in any Service Supplement (excluding these TOS), the terms and c[...]
+            <h4>Contact</h4>
+      <p>Questions about these terms can be sent to <a href="mailto:hello@minlalabs.com">hello@minlalabs.com</a>.</p>
+    </div>
+  </div>
+
+  <div class="footer-wrap">
+    <div class="footer-links">
+      <a href="/">Home</a>
+    </div>
+    <p class="footer">&copy; 2026 Minla Labs, Inc.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
