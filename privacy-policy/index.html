@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - Minla Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,1,300;9..144,1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F7F4EC;
+    --navy: #16223B;
+    --rust: #B5502E;
+    --gray: #7A7A72;
+    --line: rgba(22,34,59,0.1);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    background: var(--cream);
+    background-image: radial-gradient(rgba(22,34,59,0.09) 1px, transparent 1px);
+    background-size: 26px 26px;
+    color: var(--navy);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+  }
+
+  .page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5vh 8vw;
+  }
+
+  .header {
+    width: 100%;
+    max-width: 720px;
+    margin-bottom: 4rem;
+  }
+
+  .logo-link {
+    display: inline-block;
+  }
+
+  .logo-link img {
+    width: min(180px, 36vw);
+    height: auto;
+    display: block;
+    image-rendering: -webkit-optimize-contrast;
+  }
+
+  .pp-content {
+    width: 100%;
+    max-width: 720px;
+    flex: 1 0 auto;
+  }
+
+  .eyebrow {
+    font-size: 10.5px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--rust);
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+  }
+
+  .pp-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: 1.8rem;
+    color: var(--navy);
+    margin-bottom: 0.6rem;
+    line-height: 1.25;
+  }
+
+  .pp-date {
+    font-size: 13px;
+    color: var(--gray);
+    margin-bottom: 2rem;
+  }
+
+  .pp-body {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--navy);
+  }
+
+  .pp-body p { margin-bottom: 1rem; }
+  .pp-body p:last-child { margin-bottom: 0; }
+
+  .pp-body h4 {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gray);
+    margin: 1.4rem 0 0.5rem;
+  }
+
+  .pp-body h4:first-child { margin-top: 0; }
+
+  .pp-body h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: 1.3rem;
+    color: var(--navy);
+    margin: 2.4rem 0 1rem;
+    line-height: 1.3;
+  }
+
+  .pp-body h5 {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+    margin: 1.2rem 0 0.4rem;
+  }
+
+  .pp-body a {
+    color: var(--rust);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(181,80,46,0.35);
+  }
+
+  .pp-body ul {
+    margin: 0 0 1rem 1.6rem;
+    padding: 0;
+  }
+
+  .pp-body ul li {
+    margin-bottom: 0.5rem;
+  }
+
+  .pp-body ul ul {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    list-style-type: circle;
+  }
+
+  .footer-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    width: 100%;
+    padding-top: 4vh;
+  }
+
+  .footer-links {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+  }
+
+  .footer-links a {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(22,34,59,0.6);
+    text-decoration: none;
+    padding: 0.6rem 0.8rem;
+    transition: color 0.2s ease;
+  }
+
+  .footer-links a:hover { color: var(--rust); }
+
+  .footer {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(122,122,114,0.6);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 480px) {
+    .page { padding: 4vh 6vw; }
+    .header { margin-bottom: 2.5rem; }
+    .pp-title { font-size: 1.5rem; }
+    .footer-wrap { gap: 0.5rem; padding-top: 3vh; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="header">
+    <a href="/" class="logo-link">
+      <img src="/logo.png" alt="Minla Labs" width="1975" height="576">
+    </a>
+  </div>
+
+  <div class="pp-content">
+    <p class="eyebrow">Legal</p>
+    <h1 class="pp-title">Privacy Policy</h1>
+    <p class="pp-date">Last Revised: December 3, 2026</p>
+    <div class="pp-body">
+      <p>This Privacy Policy describes the types of information that Minla Labs, Inc. (&ldquo;Minla Labs,&rdquo; &ldquo;we,&rdquo; or &ldquo;us&rdquo;) may collect from you when you visit us at https://minlalabs.com or use our other products and services that include an authorized link to this Privacy Policy, including the Minla Labs software platform at https://app.minlalabs.com (collectively, the &ldquo;Services&rdquo;). This Privacy Policy describes (i) how we use the information we collect, (ii) with whom we share it, (iii) how we protect it, and (iv) the choices we offer you regarding our collection and use of such information.</p>
+
+      <h4>1. Information We Collect.</h4>
+      <p><strong>What we collect from you.</strong> The information we collect about you may include:</p>
+      <ul>
+        <li>Contact information, such as name, postal address, email address, and phone number;</li>
+        <li>Account and login information, such as your account name, work email address and authentication information used to provide secure access;</li>
+        <li>Business contact and billing information, such as business name, billing address, invoicing and payment transaction information, as applicable;</li>
+        <li>Communication information, such as any information you send us via email or through other communication channels;</li>
+        <li>Usage information related to your use of the Services, including activities performed on the Services, how the Services are used, and time spent on the Services; and</li>
+        <li>Publicly available business or professional information, such as business profiles and public communications that mention Minla Labs.</li>
+      </ul>
+      <p><strong>Information processed on behalf of customers.</strong> When Minla Labs provides its platform and related services to a business customer, we may process information obtained through customer-authorized access to advertising accounts, web analytics, business profiles, websites, and other business and marketing systems. This may include business metrics, marketing, lead, booking and order information, and authorized contact or online identifiers. We use this information to provide and support the agreed Services under our customer agreements and Terms of Service, rather than for our own unrelated purposes. We refer to personal information processed on behalf of customers as Customer Personal Data.</p>
+      <p>The Services are not intended for the processing of Protected Health Information (PHI). Customers shall not intentionally provide or authorize the transmission of PHI to Minla Labs. Customer-derived email addresses and telephone numbers are excluded, removed or masked before persistent storage in business or analytical datasets. Customer-authorized audience targeting and exclusion may use hashed contact identifiers where permitted by law and platform policies. Hashed or masked information that remains identifiable is not anonymous.</p>
+      <p><strong>What we collect from third parties.</strong> In connection with our own business operations, the information we collect about you from third parties may include:</p>
+      <ul>
+        <li>Contact information, such as name, postal address, email address, and phone number;</li>
+        <li>Communication information, such as any information a third party sends us about you via email or through other communication channels;</li>
+        <li>Usage information related to your use of the Services, including activities performed on the Services, how the Services are used, and time spent on the Services; and</li>
+        <li>Publicly available business or professional information, such as information about your business affiliation and public communications.</li>
+      </ul>
+      <p><strong>What we collect via automated collection.</strong> When you use the Services, we may collect certain information automatically, including through server logs, cookies and similar technologies used to operate and secure the Services, remember preferences, or analyze use of the Services. A cookie is a text file that websites send to a visitor&rsquo;s device to identify a browser or store information or settings. Where used, analytics services may collect information about use of the Services and user traffic. The information we collect by automated means may include:</p>
+      <ul>
+        <li>Information about the devices you use to access the Services (such as the IP address and the type of the device, operating system, and web browser);</li>
+        <li>Dates, times, and duration of use of the Services (including whether you are a repeat or first time visitor); and</li>
+        <li>Information on actions taken when using the Services (such as page views and website navigation patterns).</li>
+      </ul>
+
+      <h4>2. How We Respond to &ldquo;Do Not Track&rdquo; Signals.</h4>
+      <p>Your web browser may let you choose whether to send a Do Not Track (&ldquo;DNT&rdquo;) signal. The Services do not currently respond to traditional DNT signals. Where required by applicable law, we honor valid opt-out preference signals, such as Global Privacy Control (&ldquo;GPC&rdquo;), as distinct from traditional DNT signals. Third-party service providers that support the Services may receive information about your interaction with our Services as described in Sections 1 and 4. Your choices regarding cookies and analytics are described in Section 6.</p>
+
+      <h4>3. How We Use the Information We Collect</h4>
+      <p>For information that we collect for our own business purposes, we may use information we obtain about you to:</p>
+      <ul>
+        <li>Complete transactions you have requested, and provide you with the products and services you request;</li>
+        <li>Send you information or materials you request;</li>
+        <li>Maintain a record of your purchases and other transactions using the Services;</li>
+        <li>Respond to your questions and comments and provide customer support;</li>
+        <li>Communicate with you about our products, services, offers, and promotions;</li>
+        <li>Operate, evaluate, and improve our business and the products and services we offer;</li>
+        <li>Analyze trends and statistics regarding use of the Services and transactions conducted using the Services;</li>
+        <li>Protect against and prevent fraud, unauthorized transactions, claims, and other liabilities, and manage risk exposure, including by identifying potential hackers and other unauthorized users;</li>
+        <li>Enforce our Terms of Service and other agreements; and</li>
+        <li>Comply with applicable legal requirements.</li>
+      </ul>
+      <p><strong>Combined Information.</strong> We may combine information collected for our own business purposes with publicly available information and information received from business partners and other third parties for the purposes described in this Privacy Policy. Customer Personal Data processed on behalf of a customer is subject to the restrictions in our Terms of Service and applicable customer agreement, including restrictions on combining personal information, sale, sharing and use outside the authorized purposes.</p>
+      <p><strong>Aggregated or De-Identified Information.</strong> Subject to applicable law and customer agreements, we may create, retain and use aggregate information validated as anonymous or de-identified so that individuals (including households where applicable) and customers cannot reasonably be identified or re-identified, solely for our internal model development, training, fine-tuning, validation, performance measurement and benchmarking, including after an engagement ends. Masked, hashed or pseudonymized individual-level records do not qualify. We maintain the information in de-identified form and take reasonable steps to prevent re-identification; we do not attempt re-identification except to validate de-identification safeguards as permitted by law. We do not sell this information or make it available for unrelated third-party model training.</p>
+      <p><strong>Other Uses.</strong> We may use information we collect for our own business purposes in other ways for which we provide notice at the time of collection, subject to applicable law. This does not expand permitted uses of information processed on behalf of a customer.</p>
+      <p>We use or may use artificial intelligence, including authorized third-party AI services, to provide aspects of the Services. We do not use personal data to train our own AI models. Customer data processed using AI services is limited to the authorized service purposes and subject to appropriate confidentiality, security, data-use and retention terms. We do not authorize providers to use customer personal data for their own unrelated model training. Our limited right to use anonymous or de-identified aggregate information is described above.</p>
+
+      <h4>4. Disclosure of Information.</h4>
+      <p><strong>Who We Disclose To.</strong></p>
+      <p>We do not sell personal information or customer data, whether in raw, individual-level, derived or aggregated form. Customer data is disclosed only as permitted by the applicable customer agreement, our Terms of Service and applicable law. We may disclose personal information about you:</p>
+      <ul>
+        <li>To contractors, service providers and other authorized third parties we use to provide the Services, subject to appropriate contractual confidentiality, security and data-use obligations;</li>
+        <li>To third-party platforms and other authorized recipients at your or our customer&rsquo;s direction, subject to applicable law, customer permissions and platform terms;</li>
+        <li>To comply with any court order, law, or legal process, including to respond to any government or regulatory request;</li>
+        <li>To enforce or apply our Terms of Service and other agreements;</li>
+        <li>If we believe disclosure is necessary or appropriate to protect the rights, property, or safety of Minla Labs, users of the Services, or others;</li>
+        <li>With your consent, where applicable.</li>
+      </ul>
+      <p>We may also transfer personal information collected for our own business purposes to a buyer or other transferee in the event of a merger, divestiture, restructuring, reorganization, dissolution, sale, or other transfer of some or all of our assets or equity, subject to applicable law. Any transfer of customer data in connection with such a transaction remains subject to our customer agreements and applicable law. We will take reasonable steps to ensure the transferee protects the information consistently with applicable obligations.</p>
+
+      <h4>5. Data Security.</h4>
+      <p>We maintain reasonable and appropriate technical and organizational measures intended to protect personal information from accidental loss and unauthorized access, use, alteration or disclosure, taking into account the nature of the information and the risks of processing. These measures include appropriate access controls, encryption, secure handling, monitoring and recovery arrangements. No method of electronic transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+      <p><strong>Retention.</strong> We retain personal information collected for our own business purposes only for as long as reasonably necessary for the purposes described in this Privacy Policy, taking into account the nature of the information, the duration of our relationship, security needs, legal obligations and the resolution of disputes. Customer data processed on behalf of customers is retained and deleted in accordance with our Terms of Service, the applicable customer agreement and applicable law. The standard customer data export and deletion framework provides a 30-calendar-day export request window and deletion from active systems within 60 calendar days of engagement termination, subject to earlier binding requirements, protected backup or vendor-held copies, legal holds and permitted anonymous or de-identified aggregate retention.</p>
+
+      <h4>6. Your Choices.</h4>
+      <p>We offer you the following choices about the information we collect from you and how we communicate with you:</p>
+      <p>Cookies. Most browsers will tell you how to stop accepting new cookies, how to be notified when you receive a new cookie, and how to disable existing cookies. Please note, however, that without cookies you may not be able to take full advantage of all of the features of the Services.</p>
+      <p><strong>Promotional Communications.</strong> If you do not want us to use your contact information to promote our products or services, you can opt out by emailing datasecurity@minlalabs.com. If you have received a promotional email from us, you can also opt out of receiving future promotional emails by following the unsubscribe instructions contained in such communication. We may still send service-related communications as necessary.</p>
+      <p><strong>Web Analytics.</strong> Where analytics or similar technologies are used, you may manage your choices using browser settings and any applicable controls we make available. Where required by applicable law, we obtain consent for non-essential cookies or similar technologies. Your choices may affect certain features of the Services.</p>
+
+      <h4>7. Accessing and Changing Your Information.</h4>
+      <p>You may send us an email at datasecurity@minlalabs.com to request access to, correction of, or deletion of personal information for which we are responsible, subject to applicable law and its exceptions. If your request concerns information we process on behalf of a business customer, please contact that business directly. Where applicable, we will assist the customer in responding to your request in accordance with our customer agreement and applicable law.</p>
+
+      <h4>8. Children Under the Age of 13.</h4>
+      <p>The Services are intended for business use and are not directed to children under the age of 13. We do not knowingly collect personal information directly from children under 13 through our Services. If we learn that we have collected such information directly from a child without legally required consent, we will take appropriate steps to delete it. If you believe this has occurred, please contact us at datasecurity@minlalabs.com.</p>
+
+      <h4>9. Changes to Our Privacy Policy.</h4>
+      <p>We reserve the right to update or change this Privacy Policy. If we make a material change, we will provide notice as required by applicable law, for example by posting the updated policy on our website or notifying you directly. Where required by law, we will provide choices or obtain consent for materially different uses. The date this Privacy Policy was last revised is at the top of this page. Changes to this Privacy Policy do not independently amend an existing customer agreement.</p>
+
+      <h4>10. Links.</h4>
+      <p>Our Services may include links to other websites or services whose privacy practices may differ from those of Minla Labs. If you submit information to any of those websites or services, your information is governed by the privacy notices that apply to those websites. We encourage you to carefully read the privacy notice of any website you visit.</p>
+
+      <h4>11. Data Transfers.</h4>
+      <p>We are based in the United States. When we obtain information about you, we may transfer, process and store such information in the United States or other locations where our authorized service providers operate. Where applicable law requires safeguards for international transfers, we will use an appropriate lawful transfer mechanism and provide information about the relevant safeguards as required. Transfers of customer data remain subject to applicable law and customer agreements.</p>
+
+      <h4>12. Notice to California Residents.</h4>
+      <p>The Notice to California Residents below supplements this Privacy Policy. The rights and obligations described in that notice apply to the extent applicable under California law.</p>
+
+      <h4>13. Notice to EEA, UK, and Swiss Residents.</h4>
+      <p>The Notice to EEA, UK and Swiss Residents below supplements this Privacy Policy where the relevant data protection laws apply.</p>
+
+      <h4>14. Contact Us.</h4>
+      <p>If you have any questions about this Privacy Policy or our information practices, or wish to exercise your privacy rights, please email Minla Labs, Inc. at datasecurity@minlalabs.com with the subject &ldquo;Privacy.&rdquo;</p>
+
+      <h3>Notice to California Residents (CCPA)</h3>
+      <p>This notice supplements the general Privacy Policy of Minla Labs (&ldquo;Minla Labs,&rdquo; &ldquo;we,&rdquo; or &ldquo;us&rdquo;). It describes our information practices and the rights of California residents (&ldquo;consumers&rdquo; or &ldquo;you&rdquo;) to the extent the California Consumer Privacy Act, as amended by the California Privacy Rights Act (&ldquo;CCPA&rdquo;), applies to Minla Labs as a business. When we process personal information on behalf of a business customer as its service provider or contractor, the customer&rsquo;s privacy practices and our customer agreement apply, and we assist the customer as required by law.</p>
+
+      <h5>Section 1. Information We Collect</h5>
+      <p>Personal information is information that identifies, relates to, describes, is reasonably capable of being associated with, or could reasonably be linked, directly or indirectly, with a particular consumer or household, as defined by the CCPA. Personal information does not include information excluded from the CCPA&rsquo;s scope, including de-identified and aggregate consumer information that meets applicable legal requirements.</p>
+      <p>The following categories describe personal information that we collect or may collect for our own business purposes, the sources and purposes of collection, and categories of recipients. For information we process on behalf of customers, see Section 1 of the general Privacy Policy and our Terms of Service.</p>
+      <p><strong>Identifiers (&ldquo;Identity Data&rdquo;).</strong></p>
+      <p>Name, business contact information, account name, online identifier, IP address, email address or other similar identifiers. Used for account administration, communications, service delivery, security and our business operations.</p>
+      <p>Sources: directly from the consumer, business customers and other business contacts, or automatically from use of the Services. Recipients: authorized hosting, authentication, communications, support and analytics providers, as applicable.</p>
+      <p><strong>Personal information categories listed in the California Customer Records statute (Cal. Civ. Code &sect;1798.80(e)) (&ldquo;Customer Records Data&rdquo;).</strong></p>
+      <p>Name, business contact details, signature, business billing information and related records. Used to administer business relationships, contracts, invoicing, payments and support.</p>
+      <p>Sources: directly from the consumer or their employer or other business contacts. Recipients: authorized business administration, billing, payment and support providers, as applicable.</p>
+      <p><strong>Professional or employment-related information (&ldquo;Professional Data&rdquo;).</strong></p>
+      <p>Business affiliation, job title and professional contact details. Used to administer business relationships and communicate about our Services.</p>
+      <p>Sources: directly from the consumer, their employer, business contacts or publicly available business information. Recipients: authorized business administration, communications and support providers, as applicable.</p>
+      <p><strong>Commercial information (&ldquo;Commercial Data&rdquo;).</strong></p>
+      <p>Records of Services purchased, requested or considered and related transactions. Used to administer customer relationships, deliver Services, maintain records and improve our business.</p>
+      <p>Sources: directly from the consumer or their employer or business contacts. Recipients: authorized business administration, billing and support providers, as applicable.</p>
+      <p><strong>Internet or other similar network activity (&ldquo;Network Data&rdquo;).</strong></p>
+      <p>Information on interaction with our website or platform, including device and browser information and usage activity. Used to operate, secure and understand use of the Services.</p>
+      <p>Sources: automatically from use of the Services. Recipients: authorized hosting, security, authentication and analytics providers, as applicable.</p>
+      <p><strong>Purposes for Collection.</strong> In addition to the purposes listed above, we use personal information for the purposes described in Section 3 of the general Privacy Policy. Account authentication information, where collected, is used for account access and security. We do not use sensitive personal information to infer characteristics about consumers or for purposes that would require a right to limit its use and disclosure under the CCPA. We may also use or disclose personal information for the following purposes:</p>
+      <ul>
+        <li>To respond to law enforcement requests and as required by applicable law, court order, or governmental regulations.</li>
+        <li>As described to you when collecting your personal information or as otherwise set forth in the CCPA.</li>
+        <li>To evaluate or conduct a merger, divestiture, restructuring, reorganization, dissolution or other transfer of some or all of our assets, subject to applicable law and Section 4 of the general Privacy Policy.</li>
+      </ul>
+      <p>We will not collect additional categories of personal information or use personal information for materially different, unrelated or incompatible purposes without providing notice and any choices required by applicable law. Retention periods are determined using the criteria described in Section 5 of the general Privacy Policy.</p>
+
+      <h5>Section 2. Disclosures of Personal Information for a Business Purpose</h5>
+      <p>We may disclose personal information for business purposes to the categories of recipients identified in Section 1 above and Section 4 of the general Privacy Policy, including:</p>
+      <ul>
+        <li>Service providers.</li>
+        <li>Internet service providers.</li>
+        <li>Data analytics providers.</li>
+        <li>Government entities.</li>
+        <li>Operating systems and platforms.</li>
+      </ul>
+      <p>When we disclose personal information to a service provider or contractor, we use appropriate contracts that specify the applicable business purposes and restrict use and disclosure as required by law. The categories of information that may be disclosed for those purposes are identified in Section 1 above:</p>
+      <ul>
+        <li>Identity Data.</li>
+        <li>Customer Records Data.</li>
+        <li>Professional Data.</li>
+        <li>Commercial Data.</li>
+        <li>Network Data.</li>
+      </ul>
+
+      <h5>Section 3. Sales and Sharing of Personal Information</h5>
+      <p>We do not sell personal information. We do not share personal information for cross-context behavioral advertising for our own business purposes. We do not knowingly sell or share personal information of consumers under 16. Transfers to advertising platforms at a business customer&rsquo;s direction are governed by the customer&rsquo;s instructions, the Terms of Service, platform rules and applicable law; they are not an authorization for Minla Labs to sell or share Customer Personal Data as a service provider or contractor. Where applicable, we honor rights to opt out of sale or sharing, including valid opt-out preference signals, and provide any required opt-out mechanisms. We do not use or disclose sensitive personal information for purposes that would trigger a right to limit under the CCPA.</p>
+
+      <h5>Section 4. Your Rights and Choices</h5>
+      <p>To the extent the CCPA applies, California residents have the rights described below, subject to applicable exceptions. These include rights to know, access, delete and correct personal information, obtain a portable copy, opt out of sale or sharing, limit certain uses or disclosures of sensitive personal information, and not be discriminated against for exercising these rights. Where we are a service provider or contractor, please direct requests to the relevant business customer.</p>
+      <p><strong>Access to Specific Information and Data Portability Rights.</strong> You have the right to request information about our collection, use and disclosure of your personal information, including beyond the preceding 12 months to the extent required by the CCPA. After verifying your request as required, we will provide the following information as applicable:</p>
+      <ul>
+        <li>The categories of personal information we collected about you.</li>
+        <li>The categories of sources for the personal information we collected about you.</li>
+        <li>Our business or commercial purpose for collecting that personal information.</li>
+        <li>The categories of third parties with whom we share that personal information.</li>
+        <li>The specific pieces of personal information we collected about you (also called a data portability request).</li>
+        <li>If we disclosed personal information for a business purpose, sold it or shared it, the applicable information about such disclosures, sales and sharing, including:
+          <ul>
+            <li>Disclosures for a business purpose, identifying the personal information categories and categories of recipients as required by law.</li>
+            <li>Sales or sharing, identifying the personal information categories and categories of recipients as required by law.</li>
+          </ul>
+        </li>
+      </ul>
+      <p><strong>Deletion and Correction Rights.</strong> You have the right to request deletion of personal information we collected from you, subject to applicable exceptions, and correction of inaccurate personal information we maintain. After verifying your request as required, we will respond and direct relevant service providers or contractors to take action as required by law. We may deny a deletion request if retaining the information is permitted or required by law, including where necessary to:</p>
+      <ul>
+        <li>Complete the transaction for which we collected the personal information, fulfill the terms of a written warranty conducted in accordance with federal law, provide a service that you requested, take actions reasonably anticipated within the context of our ongoing business relationship with you, or otherwise perform our contract with you.</li>
+        <li>Detect security incidents, protect against malicious, deceptive, fraudulent, or illegal activity, or prosecute those responsible for such activities.</li>
+        <li>Debug products to identify and repair errors that impair existing intended functionality.</li>
+        <li>Exercise free speech, ensure the right of another consumer to exercise that consumer&rsquo;s free speech rights, or exercise another right provided for bylaw.</li>
+        <li>Comply with the California Electronic Communications Privacy Act (Cal.Penal Code &sect;1546 et. seq.).</li>
+        <li>Engage in qualifying public or peer-reviewed research where the statutory exception applies.</li>
+        <li>Enable solely internal uses that are reasonably aligned with consumer expectations based on your relationship with us.</li>
+        <li>Comply with a legal obligation.</li>
+        <li>Make other internal and lawful uses of the information that are compatible with the context in which you provided it.</li>
+      </ul>
+      <p><strong>Exercising Your Privacy Rights.</strong></p>
+      <p>To exercise your applicable rights, contact us using the method below. You may also use a valid opt-out preference signal where applicable to exercise the right to opt out of sale or sharing.</p>
+      <p>Email datasecurity@minlalabs.com with the subject &ldquo;Privacy,&rdquo; specifying the right you wish to exercise.</p>
+      <p>You, or someone legally authorized to act on your behalf, may submit a request relating to your personal information. We may request information reasonably necessary to verify your identity or authority when required by law. We will use information provided for verification only as permitted by law. You may make a request to know or access up to the number of times required by the CCPA. You do not need to create an account to submit a request. Requests to opt out of sale or sharing or limit use and disclosure of sensitive personal information, where applicable, will be handled without verification except as permitted by law.</p>
+      <p><strong>Response Timing and Format.</strong> We will acknowledge and respond to requests within the periods required by applicable law. For verified requests to know, correct or delete under the CCPA, the usual response period is 45 days; if an extension is permitted, we will notify you of the reason and extension period. We will provide disclosures for the period and in the format required by law, including a readily usable format for data portability. We do not charge a fee unless permitted by law. If we cannot comply with a request, we will explain the reason as required by law.</p>
+
+      <h5>Section 5. Non-Discrimination</h5>
+      <p>We will not discriminate against you for exercising any of your CCPA rights. Unless permitted by the CCPA, we will not:</p>
+      <ul>
+        <li>Deny you goods or services;</li>
+        <li>Charge you different prices or rates for goods or services, including through granting discounts or other benefits or imposing penalties;</li>
+        <li>Provide you a different level or quality of goods or services, including denial of goods or services; or</li>
+        <li>Suggest that you may receive a different price or rate for goods or services or a different level or quality of goods or services.</li>
+      </ul>
+      <p>If we introduce a financial incentive program subject to the CCPA, we will provide the required notice and obtain any required consent before participation.</p>
+
+      <h5>Section 6. Other California Privacy Rights</h5>
+      <p>California&rsquo;s &ldquo;Shine the Light&rdquo; law (Civil Code Section &sect;1798.83) permits users of this Site that are California residents to request certain information regarding our disclosure of personal information to third parties for their direct marketing purposes. To make such a request, please contact us.</p>
+
+      <h5>Section 7. Changes to this CA Privacy Policy</h5>
+      <p>We may update this notice from time to time. The date of the latest revision appears at the top of the general Privacy Policy. We will provide any additional notice required by applicable law.</p>
+
+      <h5>Section 8. Contact Us</h5>
+      <p>If you have questions about this notice or wish to exercise applicable California privacy rights or request an accessible alternative format, please contact us at:</p>
+      <p>datasecurity@minlalabs.com (subject: &ldquo;Privacy&rdquo;)</p>
+
+      <h3>Notice to EEA, UK and Swiss Residents</h3>
+      <p>This notice supplements the general Privacy Policy of Minla Labs (&ldquo;Minla Labs,&rdquo; &ldquo;we,&rdquo; or &ldquo;us&rdquo;) where the applicable data protection laws of the European Economic Area (EEA), United Kingdom (UK) or Switzerland apply.</p>
+
+      <p><strong>1. Controller and Processor.</strong> Minla Labs, Inc. acts as the controller of personal data collected for its own business purposes, such as website use, communications and account administration. Where we process personal data on behalf of a business customer, that customer acts as controller and Minla Labs acts as processor, subject to our customer agreement and applicable law. Please direct requests about customer-controlled data to the relevant customer. Contact Minla Labs at datasecurity@minlalabs.com for our controller activities. Where a representative or data protection officer is legally required, we will provide the applicable contact details.</p>
+
+      <p><strong>2. Legal Basis.</strong> Our legal basis for processing personal data for our own business purposes varies based on the context in which it is collected. Where applicable, we rely on the following legal grounds:</p>
+      <ul>
+        <li>Your consent, where required, for example for certain marketing communications or non-essential cookies;</li>
+        <li>Performance of a contract with you or steps at your request before entering into a contract, including provision of requested Services;</li>
+        <li>Compliance with applicable legal obligations, including recordkeeping and responding to lawful requests; or</li>
+        <li>Our legitimate interests or those of a third party, where not overridden by your interests and fundamental rights, including administering business relationships, providing and improving our Services, securing our systems, preventing fraud and communicating about our Services where permitted.</li>
+      </ul>
+      <p>We process personal data for the purposes described in this Privacy Policy and provide notice and obtain any required consent for materially different uses. Where information is required to enter into or perform a contract or comply with a legal obligation, failure to provide it may prevent us from providing the requested Services. The categories, sources and recipients of information are described in Sections 1 and 4 of the general Privacy Policy. Where applicable, we provide additional information about qualifying automated decisions and related rights as required by law.</p>
+
+      <p><strong>3. Transfers of Data.</strong> We are based in the United States and may transfer your personal data to the United States or other countries where authorized service providers operate. Where applicable data protection laws restrict such transfers, we rely on a lawful transfer mechanism appropriate to the relevant transfer, such as an applicable adequacy decision or approved contractual safeguards. Information regarding the relevant destination countries, adequacy determinations and safeguards, including how to obtain a copy where applicable, may be requested by contacting us at datasecurity@minlalabs.com. Customer data transfers remain subject to the applicable customer agreement and law.</p>
+
+      <p><strong>4. Retention of Data.</strong> We retain personal data for the periods and according to the criteria described in Section 5 of the general Privacy Policy, subject to applicable law and customer agreements.</p>
+
+      <p><strong>5. Your Rights.</strong> Under applicable data protection law and subject to applicable exceptions, you may have the right to:</p>
+      <ul>
+        <li>Request access to your personal data (known as a &ldquo;<strong>data subject access request</strong>&rdquo;). This enables you to receive a copy of the personal data we hold about you and to check that we are lawfully processing it;</li>
+        <li>Request correction of the personal data that we hold about you. This enables you to have any incomplete or inaccurate information we hold about you corrected;</li>
+        <li>Request the erasure of your personal data. This enables you to ask us to delete or remove personal data when there is no good reason for us continuing to process it. You also have the right to ask us to stop processing personal data where we are relying on a legitimate interest and there is something about your particular situation which makes you want to object to processing on this ground;</li>
+        <li>Request the restriction of processing of your personal data. This enables you to ask us to suspend the processing of personal data about you, for example if you want us to establish its accuracy or the reason for processing it;</li>
+        <li>Withdraw your consent at any time where processing is based on consent, without affecting the lawfulness of processing before withdrawal. You may object to direct marketing at any time or change your marketing preferences using the unsubscribe instructions in our communications. We will stop processing for the purposes of withdrawn consent unless another lawful basis applies;</li>
+        <li>Complain to the relevant supervisory authority, including your local data protection authority in the EEA, the UK Information Commissioner&rsquo;s Office (ico.org.uk), or the Swiss Federal Data Protection and Information Commissioner (edoeb.admin.ch); and</li>
+        <li>Request data portability and, where applicable, exercise rights concerning solely automated individual decisions, including human review of qualifying decisions.</li>
+      </ul>
+      <p>If you want to exercise any applicable right concerning personal data for which Minla Labs acts as controller, please contact us at datasecurity@minlalabs.com with the subject &ldquo;Privacy.&rdquo; If we process the data on behalf of a customer, please contact that customer directly. We will respond in accordance with the applicable legal requirements and time periods.</p>
+      <p>You will not have to pay a fee to exercise your rights unless a fee is permitted by applicable law. We may request information reasonably necessary to verify your identity and may decline or limit a request where permitted or required by law, explaining the reason as applicable.</p>
+    </div>
+  </div>
+
+  <div class="footer-wrap">
+    <div class="footer-links">
+      <a href="/">Home</a>
+    </div>
+    <p class="footer">&copy; 2026 Minla Labs, Inc.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
